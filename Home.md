@@ -1,1 +1,10 @@
-Welcome to the ing-sw-apps-moviles-hfmn wiki!
+# Bienvenido a la wiki del equipo
+
+
+### Integrantes
+
+| Nombre	      | Correo                  |
+|---------------------|-------------------------|
+|Nilson Parra|n.parram@uniandes.edu.co|
+|--|--|
+|--|--|
