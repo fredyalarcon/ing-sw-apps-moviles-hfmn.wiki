@@ -51,3 +51,9 @@
 
 * El entregable de la app movil será el APK subido en el repositorio para ser descargado.
 
+### Gitflow: 
+
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/123336163/aa33448b-5821-4dac-a219-ef87e91b71a5)
+
+Fuente de la imagen: https://www.atlassian.com/es/git/tutorials/comparing-workflows/gitflow-workflow
+
