@@ -15,6 +15,10 @@
 
 ## Acuerdo de trabajo
 
+### Horario de disponibilidad:
+
+* 7 AM y 6 PM de lunes a domingo.
+
 ### Compromisos:
 
 * Al inicio de cada semana se tendrá una reunión para planificar las actividades de la semana a las 6:30 PM. 
