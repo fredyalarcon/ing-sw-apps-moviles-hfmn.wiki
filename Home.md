@@ -1,4 +1,4 @@
-# Bienvenido a la wiki del equipo
+# Bienvenido a la wiki del proyecto
 
 
 ## Integrantes
