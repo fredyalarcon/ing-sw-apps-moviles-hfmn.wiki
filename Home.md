@@ -11,8 +11,6 @@
 |Fredy Alarcon Fonseca |f.alarconf@uniandes.edu.co |
 
 
-## [Product backlog](BACKLOG)
-
 ## Acuerdo de trabajo
 
 ### Horario de disponibilidad:
