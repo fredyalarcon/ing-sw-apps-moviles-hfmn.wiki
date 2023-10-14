@@ -13,5 +13,5 @@ HU010 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artis
 HU011 | Agregar album a coleccionista  | Como coleccionista quiero agregar un album para poder venderlo o intercambiarlo | NA | | Nilson Parra
 HU012 | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información. | NA |   | Fredy Alarcon
 HU013 | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociar a los artistas. | NA |   | Fredy Alarcon
-HU014 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información. | NA |   | Fredy Alarcon
+HU014 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información. | NA |   | Monica Muñoz
 [HU015](HU015) | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información. | 3 |   | Humberto Maury
