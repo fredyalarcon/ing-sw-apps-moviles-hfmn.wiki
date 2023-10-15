@@ -4,4 +4,4 @@
 
 # Reuniones
 
-### Semana 1
+### [Semana 1](https://youtu.be/QJaFgXVrtKA)
