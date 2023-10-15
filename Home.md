@@ -19,7 +19,7 @@
 
 ### Compromisos:
 
-* Al inicio de cada semana se tendrá una reunión para planificar las actividades de la semana a las 6:30 PM. 
+* Al inicio de cada semana se tendrá una reunión para planificar las actividades de la semana a las 7:30 PM. 
 
 * Todos los miembros del equipo se comprometen a cumplir con los compromisos asignados durante todas las etapas del proyecto, en caso de presentarse retrasos o bloqueos en las actividades se debe dar aviso temprano de lo que está pasando y solicitar ayuda de los demás miembros del equipo. 
 
@@ -33,9 +33,9 @@
 
 ### Metodología de trabajo:
 
-* El equipo se reunirá cada 2-3 dias por 10 minutos (daily meeting) a las 6 PM (Lunes, Miercoles) 8 AM (Sábados). 
+* El equipo se reunirá cada 2-3 dias por 10 minutos (daily meeting) a las 7:30 PM (Lunes, Miercoles) 8 AM (Sábados). 
 
-* Reunión de planeación al inicio de cada sprint los días lunes a las 6:30 PM. 
+* Reunión de planeación al inicio de cada sprint los días lunes a las 7:30 PM. 
 
 * Retrospectiva el último sábado de cada sprint a las 8:30 AM. 
 
