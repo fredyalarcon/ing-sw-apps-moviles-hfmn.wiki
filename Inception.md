@@ -2,6 +2,6 @@
 
 ## [Diseño de UX/UI](https://www.figma.com/file/lB43huClncmqpuOcreZUOH/Vinilos?type=design&node-id=219%3A356&mode=design&t=pU5TzoO5oax4sVSm-1)
 
-## Reuniones
+# Reuniones
 
 ### Semana 1
