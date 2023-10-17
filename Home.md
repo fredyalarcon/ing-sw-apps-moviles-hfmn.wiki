@@ -14,13 +14,11 @@
 
 ## Acuerdo de trabajo
 
-### Horario de disponibilidad:
-
-* 7 AM y 6 PM de lunes a domingo.
-
-### Compromisos:
+### Franja de reunion:
 
 * Al inicio de cada semana se tendrá una reunión para planificar las actividades de la semana a las 7:30 PM. 
+
+### Compromisos:
 
 * Todos los miembros del equipo se comprometen a cumplir con los compromisos asignados durante todas las etapas del proyecto, en caso de presentarse retrasos o bloqueos en las actividades se debe dar aviso temprano de lo que está pasando y solicitar ayuda de los demás miembros del equipo. 
 
