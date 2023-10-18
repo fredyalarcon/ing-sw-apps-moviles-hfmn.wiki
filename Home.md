@@ -14,7 +14,7 @@
 
 ## Acuerdo de trabajo
 
-### Franja de reunion:
+### Franja de reunión:
 
 * Al inicio de cada semana se tendrá una reunión para planificar las actividades de la semana a las 7:30 PM. 
 
