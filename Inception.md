@@ -1,6 +1,6 @@
 ## [Backlog](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/BACKLOG)
 
-## [Diseño de UX/UI](https://www.figma.com/file/lB43huClncmqpuOcreZUOH/Vinilos?type=design&node-id=219%3A356&mode=design&t=pU5TzoO5oax4sVSm-1)
+## [Diseño de UX/UI](https://www.figma.com/file/lB43huClncmqpuOcreZUOH/Vinilos?type=design&node-id=369%3A1245&mode=design&t=I7T2X0lHC4aGMHlH-1)
 
 # Reuniones
 
