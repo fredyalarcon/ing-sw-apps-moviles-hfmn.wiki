@@ -1,6 +1,6 @@
 # Retrospectiva Estrella de mar
 
-## [Vídeo]()
+## [Vídeo](https://youtu.be/Yl274dqkqE4)
 
 ## [Miro](https://miro.com/app/board/uXjVNW3SdIM=/?share_link_id=881478026327)
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/a52873bc-79b4-422b-bdf5-2d49eeed245c)
