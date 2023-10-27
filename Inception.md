@@ -9,8 +9,4 @@
 
 ### [Semana 2](https://youtu.be/W2YGUawQHmw)
 
-# Retrospectiva Inception
-
-### [Vídeo]()
-
-### [Miro]()
+# [Retrospectiva Inception]()
