@@ -1,4 +1,4 @@
-# Estrategia de Pruebas 
+# [Estrategia de Pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Estrategia-de-Pruebas)
 
 # Reuniones
 
