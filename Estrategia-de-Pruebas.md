@@ -1,6 +1,6 @@
-Estrategia de Pruebas 
+# Estrategia de Pruebas 
 
-Aplicación Bajo Pruebas 
+### Aplicación Bajo Pruebas 
 
 Nombre Aplicación: Vinilos 
 
@@ -8,7 +8,7 @@ Versión: 1.0
 
 Descripción: Vinilos es una aplicación móvil que permite la interacción entre melómanos, para compartir sus álbumes, mostrar la información de artistas de las canciones e información del coleccionista dueño de dicho álbum. 
 
-Funcionalidades Core: 
+### Funcionalidades Core: 
 
 En la opción de menú Álbumes se visualiza el listado de álbumes 
 
@@ -22,20 +22,20 @@ En la opción de crear álbum que se encuentra en el listado de álbumes, se cue
 
 En la opción de asociar tracks que se encuentra en el listado de álbumes, se cuenta con el listado de tracks que se pueden asociar por medio de la selección de estos 
 
-Diagrama Componente-Conector: 
+### Diagrama Componente-Conector: 
 
-Diagrama de Contexto: 
+### Diagrama de Contexto: 
 
-Modelo de Datos: 
+### Modelo de Datos: 
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/4da7d9b3-53b8-40f2-be50-556159ab8400)
 
-Modelo de GUI: 
+### Modelo de GUI: 
 
+[UI](https://www.figma.com/file/lB43huClncmqpuOcreZUOH/Vinilos?type=design&node-id=369-1245&mode=design&t=tJAJqlHn2OBtpVe0-0)
 
+## Contexto de la estrategia de pruebas 
 
-Contexto de la estrategia de pruebas 
-
-Objetivos:  
+### Objetivos:  
 
 Encontrar errores funcionales de la aplicación usando pruebas manuales 
 
@@ -43,17 +43,17 @@ Realizar pruebas exploratorias y pruebas automatizadas E2E.
 
 Enfocar estas pruebas para detectar defectos en las historias HU01 Listar álbumes y HU03 Listas artistas 
 
-Duración de la iteración de pruebas:  
+### Duración de la iteración de pruebas:  
 
 3 días 
 
-Presupuesto de pruebas: 
+## Presupuesto de pruebas: 
 
-Recursos Humanos 
+### Recursos Humanos 
 
 Se contará con 4 ingenieros automatizadores, cada uno con una disponibilidad de tiempo de 2 horas, para esto se tendrá una jornada laboral de 8 horas diarias por 3 días.  
 
-Recursos Computacionales 
+### Recursos Computacionales 
 
 1 maquina física 
 
@@ -99,8 +99,12 @@ Android 11
 
 RAM 4GB 
 
-Recursos Económicos para la contratación de servicios/personal: 
+### Recursos Económicos para la contratación de servicios/personal: 
 
 No se cuenta con recursos económicos para la contratación de servicios externos 
 
-TNT (Técnicas, Niveles y Tipos) de pruebas: 
+### TNT (Técnicas, Niveles y Tipos) de pruebas: 
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/61e0f14a-8a10-4f8a-9980-29e1154994b3)
+
+### Distribución de Esfuerzo 
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/2c1badee-c5ea-4e15-8e38-82ab65e9d159)
