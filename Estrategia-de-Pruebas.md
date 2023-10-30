@@ -1,0 +1,106 @@
+Estrategia de Pruebas 
+
+Aplicación Bajo Pruebas 
+
+Nombre Aplicación: Vinilos 
+
+Versión: 1.0 
+
+Descripción: Vinilos es una aplicación móvil que permite la interacción entre melómanos, para compartir sus álbumes, mostrar la información de artistas de las canciones e información del coleccionista dueño de dicho álbum. 
+
+Funcionalidades Core: 
+
+En la opción de menú Álbumes se visualiza el listado de álbumes 
+
+En el listado de álbumes al dar clic sobre algún álbum se puede ver el detalle del álbum seleccionado 
+
+En la opción de menú Artistas se visualiza el listado de artistas 
+
+En el listado de artistas al dar clic sobre algún artista se puede ver el detalle del artista seleccionado 
+
+En la opción de crear álbum que se encuentra en el listado de álbumes, se cuenta con las características de nombre, fecha de lanzamiento y descripción para crear un álbum 
+
+En la opción de asociar tracks que se encuentra en el listado de álbumes, se cuenta con el listado de tracks que se pueden asociar por medio de la selección de estos 
+
+Diagrama Componente-Conector: 
+
+Diagrama de Contexto: 
+
+Modelo de Datos: 
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/4da7d9b3-53b8-40f2-be50-556159ab8400)
+
+Modelo de GUI: 
+
+
+
+Contexto de la estrategia de pruebas 
+
+Objetivos:  
+
+Encontrar errores funcionales de la aplicación usando pruebas manuales 
+
+Realizar pruebas exploratorias y pruebas automatizadas E2E. 
+
+Enfocar estas pruebas para detectar defectos en las historias HU01 Listar álbumes y HU03 Listas artistas 
+
+Duración de la iteración de pruebas:  
+
+3 días 
+
+Presupuesto de pruebas: 
+
+Recursos Humanos 
+
+Se contará con 4 ingenieros automatizadores, cada uno con una disponibilidad de tiempo de 2 horas, para esto se tendrá una jornada laboral de 8 horas diarias por 3 días.  
+
+Recursos Computacionales 
+
+1 maquina física 
+
+Sistema operativo Windows 10 de 32 bits  
+
+Memoria RAM 16 Gigas 
+
+Disco 512Gb SSD 
+
+1 maquina física  
+
+Sistema operativo Windows 11 de 64 bits  
+
+Memoria RAM 32 Gigas 
+
+Disco 250 Gb SSD 
+
+1 maquina física  
+
+Sistema operativo Ubuntu de 64 bits 
+
+Memoria RAM 32 Gigas 
+
+Disco 1 Tera SSD 
+
+1 maquina física  
+
+Sistema operativo Windows 10 de 64 bits  
+
+Memoria RAM 16 Gigas 
+
+Disco 1 Tera SSD 
+
+1 celular  
+
+Android 10 
+
+RAM 4GB 
+
+1 celular  
+
+Android 11 
+
+RAM 4GB 
+
+Recursos Económicos para la contratación de servicios/personal: 
+
+No se cuenta con recursos económicos para la contratación de servicios externos 
+
+TNT (Técnicas, Niveles y Tipos) de pruebas: 
