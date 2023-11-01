@@ -4,4 +4,4 @@
 
 ### [Semana 1](https://youtu.be/WRs2JZcHAfU)
 
-### [Semana 2]()
+### [Semana 2](https://youtu.be/a_QCiJM4X0A)
