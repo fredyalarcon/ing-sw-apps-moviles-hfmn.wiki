@@ -2,6 +2,6 @@
 
 # Reuniones
 
-### [Semana 1](https://youtu.be/9tVwT4pMICI)
+### [Semana 1](https://youtu.be/WRs2JZcHAfU)
 
 ### [Semana 2]()
