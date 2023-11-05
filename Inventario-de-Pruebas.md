@@ -15,4 +15,4 @@ PE04| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de 
 PE05| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes ordenada por el nombre del álbum de forma ascendente.  |  |
 PE06| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes contiene el nombre y fecha de lanzamiento.  |  |
 PE07| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes la fecha de lanzamiento del álbum debe mostrarse en el formato DD/MM/AAAA.  |  |
-PE08| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo |Salir e ingresar a la lista de álbumes   |  | [Bug55](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/55)
+PE08| 30/10/2023 | Humberto | Listar álbumes | Funcional | Negativo |Salir e ingresar a la lista de álbumes|  | [Bug55](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/55)
