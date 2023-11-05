@@ -17,3 +17,6 @@ PE06| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de 
 PE07| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes la fecha de lanzamiento del álbum debe mostrarse en el formato DD/MM/AAAA.  |  |
 PE08| 30/10/2023 | Humberto | Listar álbumes | Funcional | Negativo |Salir e ingresar a la lista de álbumes|  [Bug55](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/55) |
 PE09| 30/10/2023 | Humberto | Listar álbumes | Funcional | Negativo |Lista de álbumes revisión de las pantallas y textos.|  [Bug59](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/59) |
+
+### [Evidencia Pruebas HU001](https://youtube.com/shorts/_DnPU9D10Vw)
+
