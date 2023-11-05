@@ -26,13 +26,13 @@ En la opción de asociar tracks que se encuentra en el listado de álbumes, se c
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/f5b77dfe-610c-4f0d-933e-9d4973a21f63)
 
 ### Diagrama de Contexto: 
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/5f8e89ff-0437-430d-a5f4-524233f4192a)
 
 ### Modelo de Datos: 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/4da7d9b3-53b8-40f2-be50-556159ab8400)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/ac256960-d813-449e-a14c-e4bb7aca38b5)
 
 ### Modelo de GUI: 
-
-[UI](https://www.figma.com/file/lB43huClncmqpuOcreZUOH/Vinilos?type=design&node-id=369-1245&mode=design&t=tJAJqlHn2OBtpVe0-0)
+https://www.figma.com/file/lB43huClncmqpuOcreZUOH/Vinilos?type=design&node-id=4-0&mode=design&t=ZhAGsc6J7EfUVexf-0
 
 ## Contexto de la estrategia de pruebas 
 
