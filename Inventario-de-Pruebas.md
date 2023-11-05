@@ -33,3 +33,5 @@ PE05| 04/11/2023 | Fredy | Listar artistas | Funcional | Positivo | Lista de art
 PE06| 04/11/2023 | Fredy | Listar artistas | Funcional | Positivo | Lista de artistas la imagen se genera correcctamente.  |  |
 PE07| 04/11/2023 | Fredy | Listar artistas | Funcional | Negativo | Salir e ingresar a la lista de artistas que se muestre toda la información|  [Bug56](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/56) |
 PE08| 04/11/2023 | Fredy | Listar artistas | Funcional | Negativo |Lista de álbumes revisión de las pantallas y textos.|  [Bug59](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/59) |
+
+### [Evidencia pruebas HU003](https://youtube.com/shorts/UBCUuEWByHw)
