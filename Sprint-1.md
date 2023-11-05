@@ -2,6 +2,8 @@
 
 # [Estrategia de Pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Estrategia-de-Pruebas)
 
+# [Inventario de Pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Inventario-de-Pruebas)
+
 # Reuniones
 
 ### [Semana 3](https://youtu.be/WRs2JZcHAfU)
