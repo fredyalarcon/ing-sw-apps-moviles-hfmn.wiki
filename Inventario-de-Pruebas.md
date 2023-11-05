@@ -1,0 +1,17 @@
+# Inventario de pruebas
+
+Aplicación bajo pruebas (APB)| Vinilos  |
+-- | ------- |
+Versión/Hash commit | Release 1.0 | 
+Ambiente de pruebas | celular Android 10 RAM 4GB, celular Android 11 RAM 4GB, Emulador Android 7, Emulador Android 8.0 | 
+
+
+Identificador de la prueba| Fecha | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Errores encontrados |
+-- | ------- |------- |------- |------- |------- |------- |------- |
+PE01| 30/10/2023 | Humberto | Listar álbumes | Funcional | Negativo | Lista de álbumes sin datos en la tabla álbumes | [Bug45](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/45) |
+PE02| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes con datos  |  |
+PE03| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes con un dato  |  |
+PE04| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes con mas de 10 datos  |  |
+PE05| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes ordenada por el nombre del álbum de forma ascendente.  |  |
+PE06| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes contiene el nombre y fecha de lanzamiento.  |  |
+PE07| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes la fecha de lanzamiento del álbum debe mostrarse en el formato DD/MM/AAAA.  |  |
