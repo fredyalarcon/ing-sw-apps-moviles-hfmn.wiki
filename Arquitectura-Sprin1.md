@@ -12,5 +12,5 @@ Código | Nombre | Descripción | Sprint | Puntos de historia
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/bded39e3-a2f3-4f70-9d16-9ad32d331d71)
 
 ## Diagrama de componentes
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/5be80ba1-9e09-4750-a941-b541198f12f9)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/f5b77dfe-610c-4f0d-933e-9d4973a21f63)
 
