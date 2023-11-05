@@ -5,7 +5,9 @@ Código | Nombre | Descripción | Sprint | Puntos de historia
 [HU003](HU003) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesen. | 1 | 5  
 
 ## Diagrama de clases
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/fde94278-b0ed-4db7-801a-1c969c6504f2)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/8ce6d606-59e7-47b7-b547-cbd832f37f7b)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/fe362368-f72b-4dbd-9581-d7ecc06f1c4f)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/44f04741-3abe-4c49-887e-cb6d54591471)
 
 ## Diagrama de paquetes
 
