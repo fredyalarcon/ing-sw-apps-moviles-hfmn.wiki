@@ -96,28 +96,29 @@ RAM 4GB
 Android 11
 RAM 4GB
 
-* Emulador
-
-Pixel 1 
+* Emulador Pixel 1 
 Android 7.0
 
-Pixel 1
+* Emulador Pixel 1
 Android 7.1
 
-Pixel 5
+* Emulador Pixel 5
 Android 8.0
 
-Pixel 6
+* Emulador Pixel 6
 Android 8.1
 
-Pixel 7
+* Emulador Pixel 7
 Android 9.0
 
-Pixel 5
+* Emulador Pixel 5
 Android 11.0
 
-Nexus 6
+* Emulador Nexus 6
 Android 6.0
+
+* Emulador Nexus 6
+Android 13.0
 
 ### Recursos Económicos para la contratación de servicios/personal: 
 
