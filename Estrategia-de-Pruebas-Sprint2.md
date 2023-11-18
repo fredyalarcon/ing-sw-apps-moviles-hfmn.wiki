@@ -23,7 +23,7 @@ En la opción de crear álbum que se encuentra en el listado de álbumes, se cue
 En la opción de asociar tracks que se encuentra en el listado de álbumes, se cuenta con el listado de tracks que se pueden asociar por medio de la selección de estos 
 
 ### Diagrama Componente-Conector: 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/f5b77dfe-610c-4f0d-933e-9d4973a21f63)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/848ce1fe-5230-4912-90e7-34ff4ef1396c)
 
 ### Diagrama de Contexto: 
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/5f8e89ff-0437-430d-a5f4-524233f4192a)
