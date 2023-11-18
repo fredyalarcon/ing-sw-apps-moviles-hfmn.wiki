@@ -14,14 +14,6 @@ PE03| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detall
 PE04| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver las canciones del álbum. |  |
 PE05| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver los comentarios del álbum. |  |
 
-## HU002 Consultar la información detallada de un álbum
-Identificador de la prueba| Fecha | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Errores encontrados |
--- | ------- |------- |------- |------- |------- |------------------------------- |------- |
-PE01| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | Seleccionar un álbum de la lista y en otra pantalla se muestra la información del detalle |  |
-PE02| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | Detalle muestra el título del álbum, el genero, la imagen de la portada, la fecha de lanzamiento del álbum, el sello discográfico y una descripción. |  |
-PE03| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver las canciones del álbum. |  |
-PE04| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver los comentarios del álbum. |  |
-
 ## HU004 Consultar la información detallada de un artista
 Identificador de la prueba| Fecha | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Errores encontrados |
 -- | ------- |------- |------- |------- |------- |------------------------------- |------- |
