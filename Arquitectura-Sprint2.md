@@ -12,7 +12,7 @@ Código | Nombre | Descripción | Sprint | Puntos de historia
 [HU007](HU007) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | 2 | 13 
 
 ## Diagrama de clases
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/43c3b33d-9d4a-436d-8d29-8a37c9a58e15)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/81f4a542-62cf-40ed-8a10-5055b04fe1e6)
 
 ## Diagrama de paquetes
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/bded39e3-a2f3-4f70-9d16-9ad32d331d71)
