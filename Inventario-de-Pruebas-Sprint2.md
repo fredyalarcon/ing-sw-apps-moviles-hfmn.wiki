@@ -3,21 +3,16 @@
 Aplicación bajo pruebas (APB)| Vinilos  |
 -- | ------- |
 Versión/Hash commit | Release 2.0 | 
-Ambiente de pruebas | celular Android 10 RAM 4GB, celular Android 11 RAM 4GB, Emulador Android 7, Emulador Android 8.0 | 
+Ambiente de pruebas | Celular Xiaomi Redmi 8 Android 10, Celular Xiaomi Redmi 12 Android 13, Celular Samsung S20 Android 13, Celular Huawei Emui 12, Celular Redmi Note 8 Android 11, Emulador: Android 6.0, 7.0, 7.1, 8.0, 8.1, 9.0, 11.0, 13.0 | 
 
-## HU001 Consultar catálogo de álbumes
+## HU002 Consultar la información detallada de un álbum
 Identificador de la prueba| Fecha | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Errores encontrados |
 -- | ------- |------- |------- |------- |------- |------- |------- |
-PE01| 30/10/2023 | Humberto | Listar álbumes | Funcional | Negativo | Lista de álbumes sin datos en la tabla álbumes | [Bug45](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/45) |
-PE02| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes con datos  |  |
-PE03| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes con un dato  |  |
-PE04| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes con mas de 10 datos  |  |
-PE05| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes ordenada por el nombre del álbum de forma ascendente.  |  |
-PE06| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes contiene el nombre y fecha de lanzamiento.  |  |
-PE07| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo | Lista de álbumes la fecha de lanzamiento del álbum debe mostrarse en el formato DD/MM/AAAA.  |  |
-PE08| 30/10/2023 | Humberto | Listar álbumes | Funcional | Negativo |Salir e ingresar a la lista de álbumes que se muestre toda la información |  [Bug55](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/55) |
-PE09| 30/10/2023 | Humberto | Listar álbumes | Funcional | Negativo |Lista de álbumes revisión de las pantallas y textos.|  [Bug59](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/59) |
-PE10| 30/10/2023 | Humberto | Listar álbumes | Funcional | Positivo |Lista de álbumes validar que salga la imagen.|  |
+PE01| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | Seleccionar un álbum de la lista y en otra pantalla se muestra la información del detalle |  |
+PE02| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | Detalle muestra el título del álbum, el genero, la imagen de la portada, la fecha de lanzamiento del álbum, el sello discográfico y una descripción. |  |
+PE03| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle debe mostrar el título del álbum, el genero, la imagen de la portada, la fecha de lanzamiento del álbum, el sello discográfico y una descripción. |  |
+PE04| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver las canciones del álbum. |  |
+PE05| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver los comentarios del álbum. |  |
 
 ### [Evidencia Pruebas HU001](https://youtube.com/shorts/_DnPU9D10Vw)
 
