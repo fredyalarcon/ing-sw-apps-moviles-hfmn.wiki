@@ -14,19 +14,18 @@ PE03| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detall
 PE04| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver las canciones del álbum. |  |
 PE05| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver los comentarios del álbum. |  |
 
-### [Evidencia Pruebas HU001](https://youtube.com/shorts/_DnPU9D10Vw)
-
-## HU003 Consultar el listado de artistas
-
+## HU002 Consultar la información detallada de un álbum
 Identificador de la prueba| Fecha | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Errores encontrados |
--- | ------- |------- |------- |------- |------- |------- |------- |
-PE01| 04/11/2023 | Fredy | Listar artistas | Funcional |  Positivo | Lista de artistas con datos  |  | 
-PE02| 04/11/2023 | Fredy | Listar artistas | Funcional | Positivo | Lista de artistas con un dato  |  |
-PE03| 04/11/2023 | Fredy | Listar artistas | Funcional | Positivo | Lista de artistas con mas de 10 datos  |  |
-PE04| 04/11/2023 | Fredy | Listar artistas | Funcional | Positivo | Lista de artistas ordenada por el nombre del artista de forma ascendente.  |  |
-PE05| 04/11/2023 | Fredy | Listar artistas | Funcional | Positivo | Lista de artistas contiene el nombre del artista.  |  |
-PE06| 04/11/2023 | Fredy | Listar artistas | Funcional | Positivo | Lista de artistas la imagen se genera correcctamente.  |  |
-PE07| 04/11/2023 | Fredy | Listar artistas | Funcional | Negativo | Salir e ingresar a la lista de artistas que se muestre toda la información|  [Bug56](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/56) |
-PE08| 04/11/2023 | Fredy | Listar artistas | Funcional | Negativo |Lista de álbumes revisión de las pantallas y textos.|  [Bug59](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/59) |
+-- | ------- |------- |------- |------- |------- |------------------------------- |------- |
+PE01| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | Seleccionar un álbum de la lista y en otra pantalla se muestra la información del detalle |  |
+PE02| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | Detalle muestra el título del álbum, el genero, la imagen de la portada, la fecha de lanzamiento del álbum, el sello discográfico y una descripción. |  |
+PE03| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver las canciones del álbum. |  |
+PE04| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle del álbum debe tener un botón para ver los comentarios del álbum. |  |
 
-### [Evidencia pruebas HU003](https://youtube.com/shorts/UBCUuEWByHw)
+## HU004 Consultar la información detallada de un artista
+Identificador de la prueba| Fecha | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Errores encontrados |
+-- | ------- |------- |------- |------- |------- |------------------------------- |------- |
+PE01| 18/11/2023 | Nilson | Detalle artista | Funcional | Positivo | Seleccionar un artista de la lista y en otra pantalla se muestra la información del detalle |  |
+PE02| 18/11/2023 | Nilson | Detalle artista | Funcional | Positivo | Detalle muestra del artista el nombre, la imagen, la descripción y la fecha de nacimiento.. |  |
+PE03| 18/11/2023 | Nilson | Detalle artista | Funcional | Positivo | Detalle tiene un botón en la parte inferior que permita ver los álbumes del artista |  |
+
