@@ -7,7 +7,7 @@ Ambiente de pruebas | Celular Xiaomi Redmi 8 Android 10, Celular Xiaomi Redmi 12
 
 ## HU002 Consultar la información detallada de un álbum
 Identificador de la prueba| Fecha | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Errores encontrados |
--- | ------- |------- |------- |------- |------- |------- |------- |
+-- | ------- |------- |------- |------- |------- |------------------------------- |------- |
 PE01| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | Seleccionar un álbum de la lista y en otra pantalla se muestra la información del detalle |  |
 PE02| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | Detalle muestra el título del álbum, el genero, la imagen de la portada, la fecha de lanzamiento del álbum, el sello discográfico y una descripción. |  |
 PE03| 15/11/2023 | Nilson | Detalle álbum | Funcional | Positivo | En el detalle debe mostrar el título del álbum, el genero, la imagen de la portada, la fecha de lanzamiento del álbum, el sello discográfico y una descripción. |  |
