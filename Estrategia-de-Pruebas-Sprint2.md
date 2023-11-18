@@ -40,19 +40,21 @@ https://www.figma.com/file/lB43huClncmqpuOcreZUOH/Vinilos?type=design&node-id=4-
 
 Encontrar errores funcionales de la aplicación usando pruebas manuales 
 
-Realizar pruebas exploratorias y pruebas automatizadas E2E. 
+Realizar pruebas exploratorias y pruebas automatizadas E2E.
 
-Enfocar estas pruebas para detectar defectos en las historias HU01 Listar álbumes y HU03 Listas artistas 
+Realizar pruebas para detectar defectos en las historias desarrolladas en este sprint HU002 Consultar la información detallada de un álbum, HU004 Consultar la información detallada de un artista y HU007 Crear un álbum.
+
+Realizar pruebas para detectar defectos en todas las historias implementadas (HU001, HU002, HU003, HU004 y HU007) después de implementar las microoptimizaciones, buenas prácticas para consumo de memoria y buenas prácticas para evitar ANRs.
 
 ### Duración de la iteración de pruebas:  
 
-3 días 
+4 días 
 
 ## Presupuesto de pruebas: 
 
 ### Recursos Humanos 
 
-Se contará con 4 ingenieros automatizadores, cada uno con una disponibilidad de tiempo de 2 horas, para esto se tendrá una jornada laboral de 8 horas diarias por 3 días.  
+Se contará con 4 ingenieros automatizadores, cada uno con una disponibilidad de tiempo de 2 horas, para esto se tendrá una jornada laboral de 8 horas diarias por 4 días.  
 
 ### Recursos Computacionales 
 
