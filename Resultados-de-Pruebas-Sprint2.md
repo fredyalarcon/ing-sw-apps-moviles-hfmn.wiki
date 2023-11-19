@@ -15,4 +15,5 @@ Se realiza la ejecución de la aplicación usando Firebase Testlab:
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/4d0761af-ee4a-4e1f-916d-48660c86b480)
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/a75cf312-47d7-4d79-ac27-85d29480513b)
 
-
+Error generado:
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/1e328f5c-0b69-40ba-9740-3db4af5868f7)
