@@ -35,6 +35,7 @@ PE02| 18/11/2023 | Monica | Crear un álbum | Funcional | Positivo | Detalle mue
 PE03| 18/11/2023 | Monica | Crear un álbum | Funcional | Positivo | Detalle tiene un botón en la parte inferior que permita ver los álbumes del artista |  |
 PE04| 18/11/2023 | Monica | Crear un álbum | Funcional | Positivo | Revisar la historia después de las optimizaciones |  |
 PE05| 18/11/2023 | Monica | Crear un álbum | Funcional | Positivo | Validar el cumplimiento de los criterios de aceptación |  |
+PE06| 19/11/2023 | Monica | Crear un álbum | Funcional | Positivo | Crear álbum con un genero que no existe | [Bug91](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/91)  |
 
 ## HU001 Consultar catálogo de álbumes
 Identificador de la prueba| Fecha | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Errores encontrados |
