@@ -8,7 +8,7 @@ HU005 | Consultar listado de coleccionistas | Como usuario visitante quiero cons
 HU006 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | NA |   | Humberto Maury
 [HU007](HU007) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | 2 | 13 | Nilson Parra
 [HU008](HU008) | Asociar tracks con un álbum| Como coleccionista quiero agregar tracks a un álbum para actualizar el catalogo. |3 | 13 | Nilson Parra
-[HU009](HU009) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | 5 | 13 | Humberto Maury
+[HU009](HU009) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | 3 | 13 | Humberto Maury
 HU010 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demas usuarios conozcan mis gustos musicales | NA | | Nilson Parra
 HU011 | Agregar album a coleccionista  | Como coleccionista quiero agregar un album para poder venderlo o intercambiarlo | NA | | Nilson Parra
 HU012 | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información. | NA |   | Fredy Alarcon
