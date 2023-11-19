@@ -6,7 +6,7 @@
 
 # [Inventario de Pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Inventario-de-Pruebas-Sprint2)
 
-# [Microoptimizaciones](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Microoptimizaciones-Sprint2)
+# [Micro optimizaciones](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Microoptimizaciones-Sprint2)
 
 # [Reporte de perfilamiento](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Reporte-perfilamiento-Sprint2)
 
