@@ -2,7 +2,7 @@
 
 Se realiza la ejecución inicial del análisis de perfilamiento el cual se muestra en el siguiente vídeo:
 
-[Análisis inicial](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/91) 
+[Análisis inicial](https://youtu.be/hPulQAEHv8U) 
 
 Después de realizar las micro optimizaciones se realiza nuevamente el análisis de perfilamiento como se muestra en el siguiente vídeo:
 
