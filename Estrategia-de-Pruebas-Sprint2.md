@@ -48,6 +48,8 @@ Realizar pruebas para detectar defectos en las historias desarrolladas en este s
 
 Realizar pruebas para detectar defectos en todas las historias implementadas (HU001, HU002, HU003, HU004 y HU007) después de implementar las micro optimizaciones.
 
+Ejecutar el análisis de desempeño con el fin de revisar que la aplicación hace un uso eficiente de los recursos.
+
 ### Duración de la iteración de pruebas:  
 
 4 días 
@@ -135,6 +137,7 @@ No se cuenta con recursos económicos para la contratación de servicios externo
 |Sistema| Funcional/Negativas| Espresso-APIs de automatización| Realizar pruebas automatizadas E2E|
 |Sistema| Funcional/Negativas| Monkey| Realizar pruebas reconocimiento|
 |Sistema| Funcional/Negativas| RIB| Realizar pruebas reconocimiento|
+|Sistema| Técnica | Android profiler | Ejecutar análisis de desempeño |
 
 ### Distribución de Esfuerzo 
 | Nivel| Tiempo| Objetivo| Descripción|
@@ -148,4 +151,6 @@ No se cuenta con recursos económicos para la contratación de servicios externo
 || ||- Ejecución de pruebas con 1 maquina (2hrs/maquina)|
 |Sistema|2 horas máquina 2 horas persona |Realizar pruebas de reconocimiento - Firebase Testlab |-Reconocimiento Firebase Testlab con 2 ingenieros |
 || ||- Ejecución de pruebas con 1 maquina (2hrs/maquina)|
+|Sistema|3 horas máquina 3 horas persona |Ejecutar análisis de desempeño - Android profiler |-Reconocimiento Android profiler con 2 ingenieros |
+|| ||- Ejecución análisis de desempeño 1 maquina (3hrs/maquina)|
 
