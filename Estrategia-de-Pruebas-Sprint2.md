@@ -147,10 +147,10 @@ No se cuenta con recursos económicos para la contratación de servicios externo
 || ||- Ejecución de pruebas con 1 maquina (4hrs/maquina)|
 || ||- Ejecución de pruebas con 2 celulares (4hrs/celular)|
 || ||- Interpretación de los reportes de pruebas con 2 ingenieros (5hrs/persona)|
-|Sistema|2 horas máquina 2 horas persona |Realizar pruebas de reconocimiento - Monkey |-Reconocimiento Monkey con 2 ingenieros |
+|Sistema|2 horas maquina 2 horas persona |Realizar pruebas de reconocimiento - Monkey |-Reconocimiento Monkey con 2 ingenieros |
 || ||- Ejecución de pruebas con 1 maquina (2hrs/maquina)|
-|Sistema|2 horas máquina 2 horas persona |Realizar pruebas de reconocimiento - Firebase Testlab |-Reconocimiento Firebase Testlab con 2 ingenieros |
+|Sistema|2 horas maquina 2 horas persona |Realizar pruebas de reconocimiento - Firebase Testlab |-Reconocimiento Firebase Testlab con 2 ingenieros |
 || ||- Ejecución de pruebas con 1 maquina (2hrs/maquina)|
-|Sistema|3 horas máquina 3 horas persona |Ejecutar análisis de desempeño - Android profiler |-Reconocimiento Android profiler con 2 ingenieros |
+|Sistema|3 horas maquina 3 horas persona |Ejecutar análisis de desempeño - Android profiler |-Reconocimiento Android profiler con 2 ingenieros |
 || ||- Ejecución análisis de desempeño 1 maquina (3hrs/maquina)|
 
