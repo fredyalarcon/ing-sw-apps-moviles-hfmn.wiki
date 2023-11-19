@@ -44,7 +44,7 @@ Realizar pruebas exploratorias y pruebas automatizadas E2E.
 
 Realizar pruebas para detectar defectos en las historias desarrolladas en este sprint HU002 Consultar la información detallada de un álbum, HU004 Consultar la información detallada de un artista y HU007 Crear un álbum.
 
-Realizar pruebas para detectar defectos en todas las historias implementadas (HU001, HU002, HU003, HU004 y HU007) después de implementar las microoptimizaciones, buenas prácticas para consumo de memoria y buenas prácticas para evitar ANRs.
+Realizar pruebas para detectar defectos en todas las historias implementadas (HU001, HU002, HU003, HU004 y HU007) después de implementar las micro optimizaciones, buenas prácticas para consumo de memoria y buenas prácticas para evitar ANRs.
 
 ### Duración de la iteración de pruebas:  
 
