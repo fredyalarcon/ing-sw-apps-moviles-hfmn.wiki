@@ -129,7 +129,18 @@ Android 13.0
 No se cuenta con recursos económicos para la contratación de servicios externos 
 
 ### TNT (Técnicas, Niveles y Tipos) de pruebas: 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/61e0f14a-8a10-4f8a-9980-29e1154994b3)
+|Nivel| Tipo| Técnica| Objetivo|
+|------------|---------|--------|---------|
+|Sistema| Funcional/Positivas-Negativas| Manuales| Realizar pruebas exploratorias|
+|Sistema| Funcional/Negativas| Espresso-APIs de automatización| Realizar pruebas automatizadas E2E|
+|Sistema| Funcional/Negativas| Monkey| Realizar pruebas reconocimiento|
+|Sistema| Funcional/Negativas| RIB| Realizar pruebas reconocimiento|
 
 ### Distribución de Esfuerzo 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/2c1badee-c5ea-4e15-8e38-82ab65e9d159)
+| Nivel| Tiempo| Objetivo| Descripción|
+|------------|---------|--------|---------|
+|Sistema|2 horas persona | Realizar pruebas exploratorias|-Pruebas exploratorias con videos y reportes de issues con 1 ingeniero (2hrs/persona)|
+|Sistema|4 horas máquina 8 horas Celular 22 horas persona |Realizar pruebas automatizadas E2E|-Reconocimiento con Esspreso con 4 ingenieros (2hrs/persona)
+- Ejecución de pruebas con 1 maquia (4hrs/maquina)
+- Ejecución de pruebas con 2 celulares (4hrs/celular)
+- Interpretación de los reportes de pruebas con 2 ingenieros (5hrs/persona) |
