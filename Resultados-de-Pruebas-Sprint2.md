@@ -1,3 +1,5 @@
+# Resultados de las pruebas manuales y automatizadas
+
 # Resultado de las pruebas realizadas con Monkey
 
 Se realiza la ejecución de la aplicación usando el Monkey:
