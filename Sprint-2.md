@@ -8,7 +8,7 @@
 
 # [Microoptimizaciones](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Microoptimizaciones-Sprint2)
 
-# [Reporte de optimizaciones](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Reporte-optimizaciones-Sprint2)
+# [Reporte de perfilamiento](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Reporte-perfilamiento-Sprint2)
 
 # [Resultados de la pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Resultados-de-Pruebas-Sprint2)
 
