@@ -1,5 +1,24 @@
 # Resultados de las pruebas manuales y automatizadas
 
+### HU002 - Consultar la información detallada de un álbum
+
+1. Las pruebas manuales nos permitieron ver que la funcionalidad de consultar la información detallada de un álbum cumple con los criterios de aceptación definidos para la historia de usuario.
+2. Las pruebas automatizadas nos permiten ejecutar rápidamente la aplicación, cuando se realizaban modificaciones para determinar si teníamos algún cambio presupuestado en la generación del detalle de un álbum. 
+3. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
+4. Se realizan la ejecución de las prueba con Esspreso y no se generan errores. 
+
+### HU004 - Consultar la información detallada de un artista
+1. Las pruebas manuales nos permitieron ver que la funcionalidad de Consultar la información detallada de un artista cumple con los criterios de aceptación definidos para la historia de usuario.
+2. Las pruebas automatizadas nos permiten ejecutar rápidamente la aplicación, cuando se realizaban modificaciones para determinar si teníamos algún cambio presupuestado en la generación del detalle de un artista cuando es una bando o un músico. 
+3. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
+4. Se realizan la ejecución de las prueba con Esspreso y no se generan errores.
+
+### HU007 - Crear un álbum
+1. Las pruebas manuales nos permitieron ver que la funcionalidad de Creación de un álbum cumple con los criterios de aceptación definidos para la historia de usuario.
+2. Las pruebas automatizadas nos permiten ejecutar rápidamente la aplicación, cuando se realizaban modificaciones para determinar si teníamos algún cambio presupuestado en la generación de creación de un álbum. 
+3. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
+4. Se realizan la ejecución de las prueba con Esspreso y no se generan errores. 
+
 ### HU001 - Consultar catálogo de álbumes
 
 1. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
