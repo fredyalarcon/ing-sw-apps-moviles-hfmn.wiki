@@ -1,4 +1,4 @@
-# Microoptimizaciones
+# Micro optimizaciones
 
 Se realiza ejecución de Android Lint con el siguiente resultado inicial:
 
