@@ -140,7 +140,7 @@ No se cuenta con recursos económicos para la contratación de servicios externo
 | Nivel| Tiempo| Objetivo| Descripción|
 |------------|---------|--------|---------|
 |Sistema|2 horas persona | Realizar pruebas exploratorias|-Pruebas exploratorias con videos y reportes de issues con 1 ingeniero (2hrs/persona)|
-|Sistema|4 horas máquina 8 horas Celular 22 horas persona |Realizar pruebas automatizadas E2E|-Reconocimiento con Esspreso con 4 ingenieros (2hrs/persona)
-- Ejecución de pruebas con 1 maquia (4hrs/maquina)
+|Sistema|4 horas máquina 8 horas Celular 22 horas persona |Realizar pruebas automatizadas E2E|-Reconocimiento con Esspreso con 4 ingenieros (2hrs/persona)|
+|| ||- Ejecución de pruebas con 1 maquia (4hrs/maquina)|
 - Ejecución de pruebas con 2 celulares (4hrs/celular)
-- Interpretación de los reportes de pruebas con 2 ingenieros (5hrs/persona) |
+- Interpretación de los reportes de pruebas con 2 ingenieros (5hrs/persona) 
