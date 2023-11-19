@@ -24,7 +24,7 @@ PE02| 18/11/2023 | Nilson | Detalle artista | Funcional | Positivo | Detalle mue
 PE03| 18/11/2023 | Nilson | Detalle artista | Funcional | Positivo | Detalle tiene un botón en la parte inferior que permita ver los álbumes del artista |  |
 PE04| 18/11/2023 | Nilson  | Detalle artista | Funcional | Positivo | Revisar la historia después de las optimizaciones |  |
 PE05| 18/11/2023 | Nilson  | Detalle artista | Funcional | Positivo | Validar el cumplimiento de los criterios de aceptación |  |
-PE06| 19/11/2023 | Nilson  | Detalle artista | Funcional | Negativo |  Seleccionar un artista de la lista tipo banda para ver el detalle | [Bug88](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/88)  |
+PE06| 19/11/2023 | Nilson  | Detalle artista | Funcional | Positivo |  Seleccionar un artista de la lista tipo banda para ver el detalle | [Bug88](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/issues/88)  |
 
 
 ## HU007 Crear un álbum
