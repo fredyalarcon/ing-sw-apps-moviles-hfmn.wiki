@@ -8,6 +8,8 @@
 
 # [Resultados de la pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Resultados-de-Pruebas-Sprint2)
 
+# [Microoptimizaciones](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Microoptimizaciones-Sprint2)
+
 # Reuniones
 
 ### [Semana 5](https://youtu.be/MDLXgtwQ5Gc)
