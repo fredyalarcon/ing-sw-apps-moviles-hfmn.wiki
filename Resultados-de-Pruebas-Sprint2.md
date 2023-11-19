@@ -17,3 +17,5 @@ Se realiza la ejecución de la aplicación usando Firebase Testlab:
 
 Error generado:
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/1e328f5c-0b69-40ba-9740-3db4af5868f7)
+
+Vídeo de prueba: [Firebase Testlab](https://youtu.be/vvrWR6Quwb0)
