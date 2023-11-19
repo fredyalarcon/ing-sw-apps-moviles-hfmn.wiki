@@ -146,3 +146,6 @@ No se cuenta con recursos económicos para la contratación de servicios externo
 || ||- Interpretación de los reportes de pruebas con 2 ingenieros (5hrs/persona)|
 |Sistema|2 horas máquina 2 horas persona |Realizar pruebas de reconocimiento - Monkey |-Reconocimiento Monkey con 2 ingenieros |
 || ||- Ejecución de pruebas con 1 maquina (2hrs/maquina)|
+|Sistema|2 horas máquina 2 horas persona |Realizar pruebas de reconocimiento - Firebase Testlab |-Reconocimiento Firebase Testlab con 2 ingenieros |
+|| ||- Ejecución de pruebas con 1 maquina (2hrs/maquina)|
+
