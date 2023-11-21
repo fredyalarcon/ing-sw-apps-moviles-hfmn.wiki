@@ -1,1 +1,13 @@
-Sprint 3
+# [Arquitectura](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Arquitectura-Sprint3)
+
+# [Estrategia de Pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Estrategia-de-Pruebas3)
+
+# [Inventario de Pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Inventario-de-Pruebas3)
+
+# [Resultados de la pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Resultados-de-Pruebas3)
+
+# Reuniones
+
+### [Semana 7](https://youtu.be/WRs2JZcHAfU)
+
+### [Semana 8](https://youtu.be/a_QCiJM4X0A)
