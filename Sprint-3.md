@@ -8,6 +8,6 @@
 
 # Reuniones
 
-### [Semana 7](https://youtu.be/WRs2JZcHAfU)
+### [Semana 7](https://youtu.be/kdram-vpvmY)
 
-### [Semana 8](https://youtu.be/a_QCiJM4X0A)
+### [Semana 8]()
