@@ -1,3 +1,5 @@
+# [Reflexión Sprint 2](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Reflexion-Sprint2)
+
 # [Arquitectura](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Arquitectura-Sprint3)
 
 # [Estrategia de Pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Estrategia-de-Pruebas3)
