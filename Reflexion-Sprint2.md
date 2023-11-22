@@ -1,0 +1,9 @@
+# Reflexión estimación Sprint 1
+
+Para el sprint 2 se realizaron las historias de usuario HU002 que corresponde a Consultar la información detallada de un álbum, la HU004 que corresponde a Consultar la información detallada de un artista y la HU007 que corresponde Crear un álbum, las dos primera con cinco puntos de historias cada una y la última con 13 puntos de historia, con 3 tareas para las que asociamos puntos de historia de acuerdo a la complejidad, esto con el fin de poder medir la ejecución por semana del sprint 2. Durante la semana número 1 del sprint (semana 6) se realizaron las dos primeras tareas de la primera historia completando 4 puntos de historia, de la historia dos se completo una tarea de 2 puntos de historia y para la última historia se realizo parte de la primera tarea con 3 puntos de historia, completando en la primera semana 9 puntos de historia. Para la segunda semana se terminaron todas las actividades planeadas para completar las 3 historias, completando en el proyecto 5 historias. 
+La velocidad esperada del equipo eran 11 puntos de historia para la semana 1 y 12 para la semana 2 del sprint 2, sin embargo al final de la semana 1 quedamos con 2 puntos de historia mas de lo estimado. A continuamos se muestra una tabla con la información de la ejecución y la gráfica de velocidad donde se muestra que la línea azul que corresponde a la ejecución quedo por encima de la línea roja que corresponde a la evolución ideal del equipo. En la retrospectiva encontramos que en este sprint dejamos menos actividades para la segunda semana ya que enfocamos mejor las actividades y aumentamos la velocidad respecto al sprint 1.
+
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/f7fb06a4-fb70-4963-90d1-be724728ee2f)
+
+# Gráfica de velocidad 
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/d5b29445-a79a-46c2-a67b-ef25638285c2)
