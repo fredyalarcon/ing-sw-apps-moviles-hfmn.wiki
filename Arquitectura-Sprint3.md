@@ -11,6 +11,14 @@ Código | Nombre | Descripción | Sprint | Puntos de historia
 [HU004](HU004) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | 2 | 5  
 [HU007](HU007) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | 2 | 13 
 
+## Historias Sprint3
+Código | Nombre | Descripción | Sprint | Puntos de historia 
+-- | ------- | --------- | -- | -- 
+[HU008](HU008) | Asociar tracks con un álbum| Como coleccionista quiero agregar tracks a un álbum para actualizar el catalogo. |3 | 13 
+[HU009](HU009) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | 3 | 13 
+[HU015](HU015) | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información. | 3  | 8 
+
+
 ## Diagrama de clases
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/81f4a542-62cf-40ed-8a10-5055b04fe1e6)
 
