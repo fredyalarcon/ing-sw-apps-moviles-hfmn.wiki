@@ -21,12 +21,12 @@ La relación de contraste de la imagen es 2,03. Esta relación se basa en un col
 La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #C08B9F y un color de fondo estimado de #FFFFFF.
 El texto hablado de este elemento en el que se puede hacer clic: "Caratula del album, A, 15/12/1985" es idéntico al de otros 3 elementos.
 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/c698326e-7181-41b3-afc4-f7484dc63395)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/82283b71-52db-4740-973f-62257878d1b6)
 
 5. Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
 El texto hablado de este elemento en el que no se puede hacer clic: "Caratula del album" es idéntico al de otros 1 elementos.
 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/b7ce7c54-c2be-4bcc-b7db-45db6aee2a7b)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/8ea2a900-ba66-4997-9e91-581426a6d4fa)
 
 Después de las correcciones:
 
@@ -37,23 +37,24 @@ Después de las correcciones:
 La relación de contraste del texto del elemento es 3,59. Esta cifra se basa en una estimación del color #878787 del primer plano y del color #FFFFFF del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4,50 para textos de pequeño tamaño o a 3,00 para textos de gran tamaño.
 El texto hablado de este elemento en el que se puede hacer clic: "0" es idéntico al de otros 1 elementos.
 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/dc59b3f0-350b-4b46-aaa4-e70b9dec0bd0)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/4b634042-fba4-435b-86bf-002c6a33ab46)
 
 7. La relación de contraste de la imagen es 2,03. Esta relación se basa en un color de primer plano estimado de #B6B6B6 y un color de fondo estimado de #FFFFFF.
 El texto hablado de este elemento en el que se puede hacer clic: "Imagen, Andres Cepeda" es idéntico al de otros 1 elementos.
 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/384fd11c-13ae-4b85-bc58-a19965173a1d)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/ea8417a8-87c4-41bb-9a97-4bc8038dec5e)
 
 8. La relación de contraste de la imagen es 2,79. Esta relación se basa en un color de primer plano estimado de #999596 y un color de fondo estimado de #F8F8F8.
 La relación de contraste de la imagen es 2,34. Esta relación se basa en un color de primer plano estimado de #A9A9AC y un color de fondo estimado de #FFFFFF.
 Hay varios elementos con la misma descripción.
 El texto hablado de este elemento en el que se puede hacer clic: "Caratula del album, Buscando América, 01/08/1984" es idéntico al de otros 1 elementos.
 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/93004fcc-bd29-4b4e-a23c-3da9ba99d81a)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/2df930f0-3bed-4136-a07f-20da6176efef)
 
 9. La relación de contraste de la imagen es 2,68. Esta relación se basa en un color de primer plano estimado de #9E9E9E y un color de fondo estimado de #FFFFFF. 
 Posible texto detectado: Álbum
 Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/171e9bf1-1d0d-47e4-92fe-9d78ebac22a4)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/8dea2f2e-cfae-4d2b-90aa-0cab18d3a2fa)
+
 
