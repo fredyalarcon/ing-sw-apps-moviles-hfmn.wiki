@@ -28,6 +28,11 @@ El texto hablado de este elemento en el que no se puede hacer clic: "Caratula de
 
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/b7ce7c54-c2be-4bcc-b7db-45db6aee2a7b)
 
+Después de las correcciones:
+
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/74232ae6-2476-4f8d-9fbd-9770a534f138)
+
+
 6. La relación de contraste del texto del elemento es 2,68. Esta cifra se basa en una estimación del color #9E9E9E del primer plano y del color #FFFFFF del segundo plano.
 La relación de contraste del texto del elemento es 3,59. Esta cifra se basa en una estimación del color #878787 del primer plano y del color #FFFFFF del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4,50 para textos de pequeño tamaño o a 3,00 para textos de gran tamaño.
 El texto hablado de este elemento en el que se puede hacer clic: "0" es idéntico al de otros 1 elementos.
