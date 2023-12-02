@@ -4,7 +4,7 @@ Se realiza la ejecución con la Test Test de Accesibilidad de Google generando e
 
 1. Este elemento tiene una altura de 24dp. ¿Por qué no la aumentas a 48dp o a un valor superior? Es posible que el contenedor principal esté procesando eventos de entrada táctil para este elemento.
 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/0a9b0463-cfcc-463e-a456-0151bebb51b0)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/6cba74cd-5965-4fae-942a-fa2a0054de12)
 
 Al realizar el ajuste correspondiente queda como se muestra en la siguiente imagen:
 
