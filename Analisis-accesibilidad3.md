@@ -16,12 +16,16 @@ Al realizar el ajuste correspondiente queda como se muestra en la siguiente imag
 3. Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/6c9512d8-7395-4f7e-bfed-0cb9c0f7c8e2)
 
+Después de los cambios:
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/88027ed3-5449-42cf-8d2d-02efaeac9ee2)
+
+
 4. La relación de contraste de la imagen es 1,77. Esta relación se basa en un color de primer plano estimado de #B8B8B8 y un color de fondo estimado de #F2F2F2. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
 La relación de contraste de la imagen es 2,03. Esta relación se basa en un color de primer plano estimado de #B6B6B6 y un color de fondo estimado de #FFFFFF.
 La relación de contraste de la imagen es 2,82. Esta relación se basa en un color de primer plano estimado de #C08B9F y un color de fondo estimado de #FFFFFF.
 El texto hablado de este elemento en el que se puede hacer clic: "Caratula del album, A, 15/12/1985" es idéntico al de otros 3 elementos.
 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/82283b71-52db-4740-973f-62257878d1b6)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/4517e287-e573-4851-8250-c8edcaf89061)
 
 5. Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla. 
 El texto hablado de este elemento en el que no se puede hacer clic: "Caratula del album" es idéntico al de otros 1 elementos.
