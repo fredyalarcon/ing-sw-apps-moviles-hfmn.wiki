@@ -11,7 +11,7 @@ Al realizar el ajuste correspondiente queda como se muestra en la siguiente imag
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/620568f1-8b52-45d5-b6a0-1c160162d1bd)
 
 2. Este elemento tiene una altura de 22dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/d840cd96-594f-415b-be11-196477fbfc78)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/3235e913-4178-4fd3-8056-057953cc23fe)
 
 3. Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/bcd1efaf-fd9b-4794-9bf2-c6fda47f050a)
