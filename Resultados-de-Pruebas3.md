@@ -1,30 +1,46 @@
 # Resultados de las pruebas manuales y automatizadas
 
-### HU002 - Consultar la información detallada de un álbum
+### HU008 - Asociar tracks con un álbum
 
-1. Las pruebas manuales nos permitieron ver que la funcionalidad de consultar la información detallada de un álbum cumple con los criterios de aceptación definidos para la historia de usuario.
-2. Las pruebas automatizadas nos permiten ejecutar rápidamente la aplicación, cuando se realizaban modificaciones para determinar si teníamos algún cambio presupuestado en la generación del detalle de un álbum. 
-3. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
-4. Se realizan la ejecución de las prueba con Esspreso y no se generan errores. 
-
-### HU004 - Consultar la información detallada de un artista
-1. Las pruebas manuales nos permitieron ver que la funcionalidad de Consultar la información detallada de un artista cumple con los criterios de aceptación definidos para la historia de usuario.
-2. Las pruebas automatizadas nos permiten ejecutar rápidamente la aplicación, cuando se realizaban modificaciones para determinar si teníamos algún cambio presupuestado en la generación del detalle de un artista cuando es una bando o un músico. 
+1. Las pruebas manuales nos permitieron ver que la funcionalidad de asociar tracks a un álbum cumple con los criterios de aceptación definidos para la historia de usuario.
+2. Las pruebas automatizadas nos permiten ejecutar rápidamente la aplicación, cuando se realizaban modificaciones para determinar si teníamos algún cambio presupuestado en la asociación de tracks a álbumes. 
 3. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
 4. Se realizan la ejecución de las prueba con Esspreso y no se generan errores.
+5. Se realizan las mejoras de accesibilidad y no se generan errores. 
 
-### HU007 - Crear un álbum
-1. Las pruebas manuales nos permitieron ver que la funcionalidad de Creación de un álbum cumple con los criterios de aceptación definidos para la historia de usuario.
-2. Las pruebas automatizadas nos permiten ejecutar rápidamente la aplicación, cuando se realizaban modificaciones para determinar si teníamos algún cambio presupuestado en la generación de creación de un álbum. 
+### HU009 - Comentar un álbum
+1. Las pruebas manuales nos permitieron ver que la funcionalidad de Comentar un álbum cumple con los criterios de aceptación definidos para la historia de usuario.
+2. Las pruebas automatizadas nos permiten ejecutar rápidamente la aplicación, cuando se realizaban modificaciones para determinar si teníamos algún cambio presupuestado en la creación y listado de Comentario de un álbum. 
+3. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
+4. Se realizan la ejecución de las prueba con Esspreso y no se generan errores.
+5. Se realizan las mejoras de accesibilidad y no se generan errores.
+
+### HU015 - Agregar un álbum a un artista
+1. Las pruebas manuales nos permitieron ver que la funcionalidad de Agregar un álbum a un artista cumple con los criterios de aceptación definidos para la historia de usuario.
+2. Las pruebas automatizadas nos permiten ejecutar rápidamente la aplicación, cuando se realizaban modificaciones para determinar si teníamos algún cambio presupuestado en la opción de Agregar un álbum a un artista. 
 3. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
 4. Se realizan la ejecución de las prueba con Esspreso y no se generan errores. 
+5. Se realizan las mejoras de accesibilidad y no se generan errores.
 
 ### HU001 - Consultar catálogo de álbumes
 
 1. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
 2. Se realizan la ejecución de las prueba con Esspreso y no se generan errores. 
 
+### HU002 - Consultar la información detallada de un álbum
+
+1. En las ejecuciones manuales después de las micro optimizaciones y no se generan errores.
+2. Se realizan la ejecución de las prueba con Esspreso y no se generan errores. 
+
 ### HU003 - Consultar el listado de artistas
+1. En las ejecuciones manuales después de las micro optimizaciones y no se genera errores.
+2. Se realizan la ejecución de las prueba con Esspreso y no se generan errores. 
+
+### HU004 - Consultar la información detallada de un artista
+1. En las ejecuciones manuales después de las micro optimizaciones y no se genera errores.
+2. Se realizan la ejecución de las prueba con Esspreso y no se generan errores. 
+
+### HU007 - Crear un álbum
 1. En las ejecuciones manuales después de las micro optimizaciones y no se genera errores.
 2. Se realizan la ejecución de las prueba con Esspreso y no se generan errores. 
 
