@@ -6,6 +6,8 @@
 
 # [Inventario de Pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Inventario-de-Pruebas3)
 
+# [Análisis de accesibilidad](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Analisis-accesibilidad3)
+
 # [Micro optimizaciones](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/microoptimizaciones3)
 
 # [Reporte de perfilamiento](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Reporte-perfilamiento-Sprint3)
