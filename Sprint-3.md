@@ -18,4 +18,4 @@
 
 ### [Semana 7](https://youtu.be/kdram-vpvmY)
 
-### [Semana 8]()
+### [Semana 8](https://youtu.be/_gPUXvMUJYA)
