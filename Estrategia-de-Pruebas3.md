@@ -22,8 +22,12 @@ En la opción de crear álbum que se encuentra en el listado de álbumes, se cue
 
 En la opción de asociar tracks que se encuentra en el listado de álbumes, se cuenta con el listado de tracks que se pueden asociar por medio de la selección de estos 
 
+En el detalle del álbum se puede seleccionar la opción canciones para listar las canciones que se encuentran asociadas al álbum
+
+En el detalle del álbum se puede seleccionar la opción comentarios para listar los comentarios y poder agregar mas comentarios cuando es un coleccionista.
+
 ### Diagrama Componente-Conector: 
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/848ce1fe-5230-4912-90e7-34ff4ef1396c)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/ea1887e3-6f97-4335-ad58-2721b8eddd72)
 
 ### Diagrama de Contexto: 
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/5f8e89ff-0437-430d-a5f4-524233f4192a)
@@ -44,11 +48,13 @@ Realizar pruebas exploratorias y pruebas automatizadas E2E.
 
 Realizar pruebas de reconocimiento usando monkey y Firebase Testlab para encontrar crashes y excepciones.
 
-Realizar pruebas para detectar defectos en las historias desarrolladas en este sprint HU002 Consultar la información detallada de un álbum, HU004 Consultar la información detallada de un artista y HU007 Crear un álbum.
+Realizar pruebas para detectar defectos en las historias desarrolladas en este sprint HU008 Asociar tracks con un álbum, HU009 Comentar un álbum y HU015 Agregar un álbum a un artista.
 
-Realizar pruebas para detectar defectos en todas las historias implementadas (HU001, HU002, HU003, HU004 y HU007) después de implementar las micro optimizaciones.
+Realizar pruebas para detectar defectos en todas las historias implementadas (HU001, HU002, HU003, HU004, HU007, HU008, HU009 y HU015) después de realizar las modificaciones del análisis de accesibilidad.
 
-Ejecutar el análisis de desempeño con el fin de revisar que la aplicación hace un uso eficiente de los recursos.
+Ejecutar el **análisis de desempeño** con el fin de revisar que la aplicación hace un uso eficiente de los recursos.
+
+Ejecutar el **análisis de accesibilidad** con el fin de revisar que la aplicación cumpla con los estándares mínimos para que sea accesible.
 
 ### Duración de la iteración de pruebas:  
 
@@ -137,7 +143,8 @@ No se cuenta con recursos económicos para la contratación de servicios externo
 |Sistema| Funcional/Negativas| Espresso-APIs de automatización| Realizar pruebas automatizadas E2E|
 |Sistema| Funcional/Negativas| Monkey| Realizar pruebas reconocimiento|
 |Sistema| Funcional/Negativas| RIB| Realizar pruebas reconocimiento|
-|Sistema| Técnica | Android profiler | Ejecutar análisis de desempeño |
+|Sistema| Técnica | Android profiler | Ejecutar **análisis de desempeño** |
+|Sistema| Técnica | Test de Accesibilidad de Google | Ejecutar **análisis de accesibilidad** |
 
 ### Distribución de Esfuerzo 
 | Nivel| Tiempo| Objetivo| Descripción|
@@ -153,4 +160,5 @@ No se cuenta con recursos económicos para la contratación de servicios externo
 || ||- Ejecución de pruebas con 1 maquina (2hrs/maquina)|
 |Sistema|3 horas maquina 3 horas persona |Ejecutar análisis de desempeño - Android profiler |-Reconocimiento Android profiler con 2 ingenieros |
 || ||- Ejecución análisis de desempeño 1 maquina (3hrs/maquina)|
-
+|Sistema|3 horas maquina 3 horas persona |Ejecutar análisis de accesibilidad - Test de Accesibilidad de Google |-Test de Accesibilidad de Google con 2 ingenieros |
+|| ||- Ejecución Test de Accesibilidad de Google 1 maquina (3hrs/maquina)|
