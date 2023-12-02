@@ -14,7 +14,7 @@ Al realizar el ajuste correspondiente queda como se muestra en la siguiente imag
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/3235e913-4178-4fd3-8056-057953cc23fe)
 
 3. Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/bcd1efaf-fd9b-4794-9bf2-c6fda47f050a)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/6c9512d8-7395-4f7e-bfed-0cb9c0f7c8e2)
 
 4. La relación de contraste de la imagen es 1,77. Esta relación se basa en un color de primer plano estimado de #B8B8B8 y un color de fondo estimado de #F2F2F2. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
 La relación de contraste de la imagen es 2,03. Esta relación se basa en un color de primer plano estimado de #B6B6B6 y un color de fondo estimado de #FFFFFF.
