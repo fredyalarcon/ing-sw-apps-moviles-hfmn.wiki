@@ -20,7 +20,7 @@ Código | Nombre | Descripción | Sprint | Puntos de historia
 
 
 ## Diagrama de clases
-![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/81f4a542-62cf-40ed-8a10-5055b04fe1e6)
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/c3a2268e-f8a2-4ba1-83b2-5b110683813a)
 
 ## Diagrama de paquetes
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/bded39e3-a2f3-4f70-9d16-9ad32d331d71)
