@@ -17,6 +17,7 @@ Al realizar el ajuste correspondiente queda como se muestra en la siguiente imag
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/6c9512d8-7395-4f7e-bfed-0cb9c0f7c8e2)
 
 Después de los cambios:
+
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/88027ed3-5449-42cf-8d2d-02efaeac9ee2)
 
 
@@ -55,10 +56,15 @@ El texto hablado de este elemento en el que se puede hacer clic: "Caratula del a
 
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/2df930f0-3bed-4136-a07f-20da6176efef)
 
+Después de los cambios:
+
+![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/97cb97b5-15b7-40e8-9459-4e7036ebc952)
+
 9. La relación de contraste de la imagen es 2,68. Esta relación se basa en un color de primer plano estimado de #9E9E9E y un color de fondo estimado de #FFFFFF. 
 Posible texto detectado: Álbum
 Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
 
 ![image](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/assets/124097969/8dea2f2e-cfae-4d2b-90aa-0cab18d3a2fa)
+
 
 
