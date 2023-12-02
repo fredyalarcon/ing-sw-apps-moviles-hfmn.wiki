@@ -6,7 +6,7 @@ Nombre Aplicación: Vinilos
 
 Versión: 3.0 
 
-Descripción: Vinilos es una aplicación móvil que permite la interacción entre melómanos, para compartir sus álbumes, mostrar la información de artistas de las canciones e información del coleccionista dueño de dicho álbum, además de comentarios sobre . 
+Descripción: Vinilos es una aplicación móvil que permite la interacción entre melómanos, para compartir sus álbumes, mostrar la información de artistas de las canciones, información del coleccionista dueño de dicho álbum, las canciones y comentarios de los álbumes. 
 
 ### Funcionalidades Core: 
 
