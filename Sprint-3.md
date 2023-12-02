@@ -8,6 +8,8 @@
 
 # [Micro optimizaciones](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/microoptimizaciones3)
 
+# [Reporte de perfilamiento](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Reporte-perfilamiento-Sprint3)
+
 # [Resultados de la pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Resultados-de-Pruebas3)
 
 # Reuniones
