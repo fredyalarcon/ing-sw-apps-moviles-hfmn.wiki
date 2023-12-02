@@ -6,6 +6,8 @@
 
 # [Inventario de Pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Inventario-de-Pruebas3)
 
+# [Micro optimizaciones](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/microoptimizaciones3)
+
 # [Resultados de la pruebas](https://github.com/fredyalarcon/ing-sw-apps-moviles-hfmn/wiki/Resultados-de-Pruebas3)
 
 # Reuniones
